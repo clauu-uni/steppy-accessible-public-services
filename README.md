@@ -171,10 +171,25 @@ Five students from **Universitat Politècnica de València (UPV)**:
 | Name | Degree | Links |
 |---|---|---|
 | **Miriam Domenech Gracia** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/miriam-domenech-gracia-aa9925389/) |
-| **Nadezhda Kuznetsova** | BSc in Biomedical Engineering | — |
+| **Nadezhda Kuznetsova** | BSc in Biomedical Engineering | [LinkedIn](https://www.linkedin.com/in/nadezhda-kuznetsova-004361456/) |
 | **Luis Rodríguez Sánchez** | BSc in Biomedical Engineering | [LinkedIn](https://www.linkedin.com/in/luis-rodr%C3%ADguez-s%C3%A1nchez-b65a99392/) |
 | **Lara Ruiz Casado** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/lara-ruiz-casado/) |
 | **Claudia Ruiz García** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/claudia-ruiz-garcia/) |
+
+---
+
+## Standards & evidence base
+
+Steppy's accessibility decisions are grounded in recognised standards and public evidence (target: **WCAG 2.2 Level AA**; manual audit still pending for full conformance):
+
+- [WCAG 2.2 (W3C WAI)](https://www.w3.org/WAI/standards-guidelines/wcag/) — web content accessibility criteria (A/AA).
+- [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) — keyboard/focus patterns for dialogs, switches, menus and form controls.
+- [EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf) — EU ICT accessibility standard (public procurement / EN harmonised with WCAG).
+- [EU Web Accessibility Directive / EU web accessibility policy](https://digital-strategy.ec.europa.eu/en/policies/web-accessibility) and the [European Commission Web Guide — Accessibility](https://op.europa.eu/en/web/webguide/accessibility).
+- [W3C COGA (Cognitive Accessibility Guidance)](https://www.w3.org/WAI/cognitive/) — plain language, step-by-step tasks, reduced memory load, clear feedback.
+- [GOV.UK Design System — Accessibility](https://design-system.service.gov.uk/accessibility/) — practical, evidence-based patterns for clear public-service forms and content.
+- [ISO 24495-1:2023 Plain language](https://www.iso.org/standard/78907.html) — principles for making information findable, understandable and usable.
+- [WebAIM Million](https://webaim.org/projects/million/) — annual empirical report on the most common real-world accessibility failures (contrast, missing labels, structure), used to prioritise fixes.
 
 ---
 
