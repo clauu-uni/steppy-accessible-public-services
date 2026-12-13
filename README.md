@@ -34,7 +34,7 @@ Steppy is a **B2C browser extension** with an **interactive mascot** — a small
 It unifies three complementary layers that today are sold separately:
 
 ### 1. 360° accessibility, built into the MVP
-All six accessibility profiles (autism/neurodivergence, dyslexia, low vision, motor disability, deaf/hard of hearing, screen reader users) plus cognitive simplification for older adults and young people — combinable, reversible, applied in real time.
+All six accessibility profiles (autism/neurodivergence, dyslexia, low vision, motor disability, deaf/hard of hearing, screen reader users) plus cognitive simplification for older adults and young people — combinable, reversible, applied in real time. Designed against **WCAG 2.2 AA**, WAI-ARIA patterns, EN 301 549 and W3C COGA guidance.
 
 ### 2. One critical scope first: bureaucracy and public administration
 The MVP attacks the environment with the worst interfaces, the most opaque language and the highest emotional cost of error: electronic government sites, appointment booking, municipal registry, public health, scholarships and benefits.

@@ -83,3 +83,17 @@ Real people do not fit one box: an 78-year-old with macular degeneration and mil
 3. **Reversible at any time** — "Change Profile" is always one click away.
 4. **Respect the operating system** — browser/OS accessibility settings are the default starting point.
 5. **Test with users, not only against checklists** — WCAG conformance is a floor, not a goal.
+
+## Standards alignment (target)
+
+Target: **WCAG 2.2 Level AA** + **WAI-ARIA patterns** + **EN 301 549** alignment (EU). Full conformance requires a manual audit (keyboard-only, screen reader, 400% zoom / 320 px reflow, non-text contrast, user testing).
+
+| Standard / guide | How Steppy applies it | Demo status |
+|---|---|---|
+| WCAG 2.2 A/AA | Perceivable (contrast, text scaling, captions/alt/labels), Operable (keyboard, focus visible, no keyboard trap, skip link, enough target size in motor mode), Understandable (plain language, consistent steps, labels/errors), Robust (semantic HTML, ARIA name/role/value, status messages). | Lighthouse 100 (automated subset); manual audit pending. |
+| WAI-ARIA APG | Dialog/alertdialog focus management, `role="switch"` + `aria-checked`, `aria-pressed` buttons, `aria-live` status, labelled controls. | Implemented in demo. |
+| EN 301 549 / EU Web Accessibility Directive | EU-facing target for ICT/public-service accessibility; WCAG 2.2 AA mapping. | Aligned by design; formal EN 301 549 audit pending. |
+| European Commission Web Guide | Public-sector web accessibility expectations and procurement context. | Aligned as reference. |
+| W3C COGA | Step-by-step flow, plain language, one thing at a time, visible progress, reduce memory load, explain why data is needed. | Core product principle / implemented in prototype. |
+| ISO 24495-1 Plain language | Findable, understandable, usable information; short sentences, concrete labels. | Applied to copy/guidance. |
+| WebAIM Million (evidence) | Prioritises common failures: low contrast, missing labels, missing alt, poor heading/landmark structure. | Used as prioritisation evidence. |
