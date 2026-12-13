@@ -97,3 +97,15 @@ Target: **WCAG 2.2 Level AA** + **WAI-ARIA patterns** + **EN 301 549** alignment
 | W3C COGA | Step-by-step flow, plain language, one thing at a time, visible progress, reduce memory load, explain why data is needed. | Core product principle / implemented in prototype. |
 | ISO 24495-1 Plain language | Findable, understandable, usable information; short sentences, concrete labels. | Applied to copy/guidance. |
 | WebAIM Million (evidence) | Prioritises common failures: low contrast, missing labels, missing alt, poor heading/landmark structure. | Used as prioritisation evidence. |
+
+**Reference links (evidence base):**
+- [WCAG 2.2 (W3C WAI)](https://www.w3.org/WAI/standards-guidelines/wcag/)
+- [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/)
+- [EN 301 549 (PDF)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf)
+- [EU web accessibility policy / Web Accessibility Directive](https://digital-strategy.ec.europa.eu/en/policies/web-accessibility)
+- [European Commission Web Guide — Accessibility](https://op.europa.eu/en/web/webguide/accessibility)
+- [W3C COGA (Cognitive Accessibility Guidance)](https://www.w3.org/WAI/cognitive/)
+- [GOV.UK Design System — Accessibility](https://design-system.service.gov.uk/accessibility/)
+- [ISO 24495-1:2023 Plain language](https://www.iso.org/standard/78907.html)
+- [WebAIM Million](https://webaim.org/projects/million/)
+
