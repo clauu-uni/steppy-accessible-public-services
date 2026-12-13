@@ -78,28 +78,11 @@ Illustrative B2C sizing: 1 million active free users in five years, 4% conversio
 
 **Trust signals:** independent accessibility audit of our own extension, published privacy policy in plain language, no account required for the free tier, open documentation in this repository.
 
-## 6. Funding (without contradicting B2C)
+## 6. Budget, Funding & Promotion (as presented)
 
-| Source | Use |
-|---|---|
-| Social-innovation and digital-inclusion grants (EU, national, regional) | MVP completion, accessibility audits, free-tier infrastructure |
-| University grants and entrepreneurship programmes (UPV) | User research, legal/GDPR advice, pilots |
-| Public accessibility programmes and NGO partnerships | Distribution to older adults and disabled users |
-| Revenue from Steppy Plus | Sustains the free tier and the team from year 2 |
-
-No institutional sales team, no procurement cycles: the plan does not depend on a B2B contract to survive.
-
-## 7. Budget — first 18 months (€120k, lean by design)
-
-| Line | € | Notes |
-|---|---|---|
-| Engineering (part-time founders + one contractor) | 45,000 | Extension, templates, sync backend |
-| Accessibility audit & user research | 18,000 | External audit, incentives for testers across the 6 profiles |
-| Legal, GDPR/DPIA, store compliance | 12,000 | DPIA, privacy policy, terms |
-| Infrastructure | 9,000 | EU-hosted, local-first, metered AI |
-| Design and brand (mascot, illustrations) | 12,000 | The mascot is part of the product |
-| Dissemination (events, video, plain-language content) | 14,000 | Associations, universities, workshops |
-| Contingency | 10,000 | |
+- **Est. MVP Budget (~€3k, Year 1):** Low cost via Local-First architecture (cloud APIs, store fees, user testing & outreach).
+- **Seed Funding:** Social innovation calls, university grants, and public accessibility programs (staying 100% B2C).
+- **Promotion (Go-to-Market):** Pilot launches via universities, neurodiversity/accessibility NGOs, senior centers, and family caregivers.
 
 ## 8. Risks
 
@@ -112,12 +95,13 @@ No institutional sales team, no procurement cycles: the plan does not depend on 
 | Extension store policy changes | Multi-store distribution plus a web-app fallback for core features |
 | Accessibility claims challenged | External audit before any public claim; publish what we do and do not guarantee |
 
-## 9. Milestones
+## 7. Roadmap & Scalability (as presented)
 
-| When | Milestone |
-|---|---|
-| Q1 2027 | Extension beta on 1 real public portal; 15-user study across profiles |
-| Q2 2027 | Public launch of the free tier (Chrome/Edge/Firefox) |
-| Q3 2027 | Steppy Plus launch; first 1,000 monthly active users |
-| Q4 2027 | 5,000 MAU, family plan, first association partnerships |
-| 2028 | Phase 2 (banking, private health, utilities); 25,000 MAU |
+**Phase 1 (Months 1–4) — MVP (Public Administration)**
+Focus on high-friction government services, including online portals, appointments, grants, healthcare and administrative procedures, with 100% verified guided journeys.
+
+**Phase 2 (Months 5–8) — Essential Services**
+Expand into banking, private healthcare, education and utilities, enhancing value through contextual assistance and anti-scam protection.
+
+**Phase 3 (Months 9–+12) — Universal Web**
+Extend the 360° accessibility engine and contextual assistant to everyday websites, including travel, e-commerce and bookings, powered by verified community templates.

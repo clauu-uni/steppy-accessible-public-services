@@ -38,6 +38,12 @@ Collects the minimum needed to understand the screen:
 
 It never reads input values, passwords, clipboard content or cookies.
 
+**Platform (as presented):** Chrome/Edge browser extension (Manifest V3) built with TypeScript; non-destructive CSS/DOM layer driven by ARIA roles.
+
+**AI assistant (as presented):** hybrid AI — on-device Gemini Nano with lightweight cloud fallback. Uses RAG over verified official sources to avoid hallucinations; sensitive fields are excluded.
+
+**Anti-scam (as presented):** verified official-domain list, Google Safe Browsing and page heuristics.
+
 ### 2.2 Task model
 Each supported procedure (e.g. "book a municipal registry appointment") is described as a small **state machine**:
 

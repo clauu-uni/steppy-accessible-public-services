@@ -127,7 +127,7 @@ The demo is an **interactive prototype**: a React app that reproduces a City Hal
 - **Tailwind CSS v4** for design tokens and the real accessibility classes
 - **Motion** for transitions, **Lucide** for icons
 - **Web Speech API** for read-aloud
-- Rule-based contextual helper in this prototype (no external AI call, no API key needed)
+- AI assistant for the (?) helper (presentation roadmap: on-device Gemini Nano with lightweight cloud fallback + RAG over verified official sources); this prototype uses a rule-based helper (no external AI call, no API key needed)
 - Deployed as a static build to **GitHub Pages** via GitHub Actions
 
 ### Run locally
@@ -156,7 +156,8 @@ No API key is required.
 │  ├─ 04-privacy-ethics-gdpr.md
 │  ├─ 05-business-plan.md    # B2C model, pricing, unit economics
 │  ├─ 06-impact-kpis.md
-│  └─ 07-competitor-analysis.md
+│  ├─ 07-competitor-analysis.md
+│  └─ 08-team.md
 ├─ pitch/
 │  └─ Steppy_Pitch_2026.pdf
 └─ LICENSE
@@ -166,15 +167,18 @@ No API key is required.
 
 ## Team
 
-Five students from **Universitat Politècnica de València (UPV)**:
+Five students from **Universitat Politècnica de València (UPV)** — interdisciplinary team (as presented):
 
-| Name | Degree | Links |
-|---|---|---|
-| **Miriam Domenech Gracia** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/miriam-domenech-gracia-aa9925389/) |
-| **Nadezhda Kuznetsova** | BSc in Biomedical Engineering | [LinkedIn](https://www.linkedin.com/in/nadezhda-kuznetsova-004361456/) |
-| **Luis Rodríguez Sánchez** | BSc in Biomedical Engineering | [LinkedIn](https://www.linkedin.com/in/luis-rodr%C3%ADguez-s%C3%A1nchez-b65a99392/) |
-| **Lara Ruiz Casado** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/lara-ruiz-casado/) |
-| **Claudia Ruiz García** | BSc in Artificial Intelligence | [LinkedIn](https://www.linkedin.com/in/claudia-ruiz-garcia/) |
+**3 AI Students** — Browser extension, local LLM/RAG & anti-scam engine
+- Miriam Domenech Gracia — [LinkedIn](https://www.linkedin.com/in/miriam-domenech-gracia-aa9925389/)
+- Lara Ruiz Casado — [LinkedIn](https://www.linkedin.com/in/lara-ruiz-casado/)
+- Claudia Ruiz García — [LinkedIn](https://www.linkedin.com/in/claudia-ruiz-garcia/)
+
+**2 Biomedical Engineering Students** — Cognitive/sensory accessibility, UX ergonomics & user validation
+- Nadezhda Kuznetsova — [LinkedIn](https://www.linkedin.com/in/nadezhda-kuznetsova-004361456/)
+- Luis Rodríguez Sánchez — [LinkedIn](https://www.linkedin.com/in/luis-rodr%C3%ADguez-s%C3%A1nchez-b65a99392/)
+
+**+ Open to collaborators:** Psychologists, Accessibility NGOs, Legal Experts, Social Workers & Volunteers.
 
 ---
 
