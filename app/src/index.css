@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDF8EE;
+  --color-cream-deep: #F5ECD9;
+  --color-gold: #E5A93C;
+  --color-gold-dark: #C88B20;
+  --color-navy: #1B4D7E;
+  --color-navy-deep: #123659;
+  --color-coral: #D94E3B;
+  --color-ink: #14293D;
+
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDF8EE;
+    color: #14293D;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* ==========================================================================
+   REAL LIVE 360° ACCESSIBILITY MODES
+   Applied to the browser viewport container so both the underlying portal
+   and Steppy's guided overlay transform authentically in real time.
+   ========================================================================== */
+
+/* 1. Autism / Calm Mode: Softens harsh colors, removes visual noise & motion */
+.a11y-calm {
+  --portal-accent: #4C6B8A;
+  background-color: #F7F5F0 !important;
+}
+.a11y-calm * {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.08s !important;
+}
+.a11y-calm .portal-noise {
+  display: none !important;
+}
+.a11y-calm .portal-calm-soften {
+  background-color: #EEF2F5 !important;
+  border-color: #D2DCE5 !important;
+  color: #243B53 !important;
+}
+
+/* 2. Dyslexia-Friendly: Generous letter/word/line spacing, left-aligned, no italics/underlines, soft cream contrast */
+.a11y-dyslexia,
+.a11y-dyslexia p,
+.a11y-dyslexia span,
+.a11y-dyslexia label,
+.a11y-dyslexia input,
+.a11y-dyslexia select,
+.a11y-dyslexia button,
+.a11y-dyslexia li,
+.a11y-dyslexia h1,
+.a11y-dyslexia h2,
+.a11y-dyslexia h3,
+.a11y-dyslexia h4 {
+  letter-spacing: 0.055em !important;
+  word-spacing: 0.14em !important;
+  line-height: 1.8 !important;
+  font-style: normal !important;
+  text-decoration: none !important;
+  text-align: left !important;
+}
+.a11y-dyslexia .dyslexia-surface {
+  background-color: #FAF3E3 !important;
+  color: #18293A !important;
+}
+
+/* 3. Low Vision (200%): High-contrast ink & borders, enlarged text/controls, single linear column */
+.a11y-low-vision {
+  font-size: 122% !important;
+}
+.a11y-low-vision h1 {
+  font-size: 2.15rem !important;
+  line-height: 1.25 !important;
+}
+.a11y-low-vision h2 {
+  font-size: 1.75rem !important;
+  line-height: 1.3 !important;
+}
+.a11y-low-vision h3 {
+  font-size: 1.4rem !important;
+}
+.a11y-low-vision p,
+.a11y-low-vision label,
+.a11y-low-vision li,
+.a11y-low-vision input,
+.a11y-low-vision select,
+.a11y-low-vision button {
+  font-size: 1.15rem !important;
+  line-height: 1.55 !important;
+}
+.a11y-low-vision .low-vision-contrast {
+  background-color: #FFFFFF !important;
+  color: #091726 !important;
+  border-color: #0B2540 !important;
+  border-width: 2px !important;
+}
+.a11y-low-vision .low-vision-stack {
+  display: flex !important;
+  flex-direction: column !important;
+  grid-template-columns: 1fr !important;
+  gap: 1.25rem !important;
+}
+.a11y-low-vision .low-vision-hide-sidebar {
+  display: none !important;
+}
+
+/* 4. Motor / Keyboard: Extra-large targets, wide spacing, bold visible focus outlines */
+.a11y-motor button,
+.a11y-motor input,
+.a11y-motor select,
+.a11y-motor a[role="button"] {
+  min-height: 54px !important;
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important;
+}
+.a11y-motor input[type="checkbox"] {
+  width: 24px !important;
+  height: 24px !important;
+  min-height: 24px !important;
+}
+.a11y-motor .motor-space {
+  gap: 1.25rem !important;
+}
+.a11y-motor button:focus-visible,
+.a11y-motor input:focus-visible,
+.a11y-motor select:focus-visible,
+.a11y-motor button:hover {
+  outline: 3px solid #1B4D7E !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 6px rgba(229, 169, 60, 0.45) !important;
+}
+
+/* 5. Deaf / Captions: Prominent visual section structure */
+.a11y-deaf .deaf-heading-highlight {
+  background-color: #FDF8EE !important;
+  border: 2px solid #1B4D7E !important;
+  border-radius: 10px !important;
+  padding: 0.65rem 1rem !important;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

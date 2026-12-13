@@ -1,0 +1,6 @@
+{
+  "name": "Steppy — Accessible Public Services",
+  "description": "Interactive prototype of Steppy, a browser extension that transforms complex public administration websites into step-by-step, accessible, scam-protected journeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
