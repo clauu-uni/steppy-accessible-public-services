@@ -87,16 +87,57 @@ If the user opens Steppy on a suspicious site (fake medical appointments, fake o
 
 Universal access first; a fair paid tier for the people who want more.
 
-| | **Free plan** — universal access guaranteed | **Steppy Plus** — €2.99–3.99 / month (or Family plan) |
-|---|---|---|
-| Visual simplification | ✅ | ✅ |
-| 6 essential accessibility settings (contrast, typography, spacing, keyboard, read-aloud) | ✅ | ✅ |
-| Guided navigation in essential public procedures | ✅ | ✅ |
-| Basic security alerts | ✅ | ✅ |
-| Unlimited contextual (?) AI assistant | — | ✅ |
-| Plain-language translation of long PDFs and legal texts | — | ✅ |
-| Profile sync across devices (a child or caregiver configures Steppy remotely for an older relative) | — | ✅ |
-| Advanced anti-scam alerts | — | ✅ |
+<table>
+  <thead>
+    <tr>
+      <th align="left"></th>
+      <th align="left">Free plan — universal access guaranteed</th>
+      <th align="left">Steppy Plus — €2.99–3.99 / month (or Family plan)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">Visual simplification</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">6 essential accessibility settings (contrast, typography, spacing, keyboard, read-aloud)</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Guided navigation in essential public procedures</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Basic security alerts</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Unlimited contextual (?) AI assistant</td>
+      <td align="center">—</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Plain-language translation of long PDFs and legal texts</td>
+      <td align="center">—</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Profile sync across devices (a child or caregiver configures Steppy remotely for an older relative)</td>
+      <td align="center">—</td>
+      <td align="center">✅</td>
+    </tr>
+    <tr>
+      <td align="left">Advanced anti-scam alerts</td>
+      <td align="center">—</td>
+      <td align="center">✅</td>
+    </tr>
+  </tbody>
+</table>
 
 Nobody is excluded for economic reasons: the free tier always covers the essential procedure.
 
