@@ -176,7 +176,7 @@ export const AccessibilityPopup: React.FC<AccessibilityPopupProps> = ({
             <button
               type="button"
               onClick={onResetAll}
-              className="inline-flex items-center gap-1 text-[#D94E3B] font-semibold hover:underline cursor-pointer"
+              className="inline-flex items-center gap-1 text-[#A82C1B] font-semibold hover:underline cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Reset all</span>

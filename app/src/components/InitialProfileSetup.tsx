@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { AccessibilitySettings } from '../types';
 import { SteppyMascot } from './SteppyMascot';
+import { useDialogFocus } from '../utils/useDialogFocus';
 
 interface InitialProfileSetupProps {
   settings: AccessibilitySettings;
@@ -72,14 +73,19 @@ export const InitialProfileSetup: React.FC<InitialProfileSetupProps> = ({
   onResetAll,
 }) => {
   const activeCount = Object.values(settings).filter(Boolean).length;
+  const dialogRef = useDialogFocus<HTMLDivElement>();
 
   return (
     <div
+      ref={dialogRef}
       role="dialog"
       aria-modal="true"
       aria-labelledby="steppy-profile-setup-title"
-      className="absolute inset-0 z-40 flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+      aria-describedby="steppy-profile-setup-description"
+      tabIndex={-1}
+      className="fixed inset-x-0 bottom-0 z-40 flex items-start justify-center p-4 sm:p-6 overflow-y-auto outline-none"
       style={{
+        top: 'var(--presenter-bar-height, 0px)',
         backgroundColor: 'rgba(253, 248, 238, 0.84)',
         backdropFilter: 'blur(3px)',
       }}
@@ -100,7 +106,10 @@ export const InitialProfileSetup: React.FC<InitialProfileSetupProps> = ({
             >
               How should Steppy adapt this website for you?
             </h2>
-            <p className="text-sm text-[#4F6275] leading-relaxed">
+            <p
+              id="steppy-profile-setup-description"
+              className="text-sm text-[#4F6275] leading-relaxed"
+            >
               Pick one or combine multiple profiles. Steppy will adapt the original City Hall page
               in place and guide you field by field.
             </p>

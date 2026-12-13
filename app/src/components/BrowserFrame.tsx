@@ -104,7 +104,7 @@ export const BrowserFrame: React.FC<BrowserFrameProps> = ({
           }`}
         >
           {isScam ? (
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#D94E3B] shrink-0">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#A82C1B] shrink-0">
               <AlertTriangle className="w-4 h-4 shrink-0" />
               <span className="hidden sm:inline">Not official</span>
             </span>

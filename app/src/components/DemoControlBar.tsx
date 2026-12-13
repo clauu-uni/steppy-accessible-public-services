@@ -22,8 +22,36 @@ export const DemoControlBar: React.FC<DemoControlBarProps> = ({
   activeA11yCount,
   onToggleA11yPopup,
 }) => {
+  const headerRef = React.useRef<HTMLElement>(null);
+
+  // Publish the presenter bar height so viewport-level dialogs can start below it
+  // (the bar stays clickable while a dialog is open, and no card is hidden behind it).
+  React.useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const apply = () => {
+      document.documentElement.style.setProperty(
+        '--presenter-bar-height',
+        `${Math.round(header.getBoundingClientRect().height)}px`
+      );
+    };
+
+    apply();
+    const observer = new ResizeObserver(apply);
+    observer.observe(header);
+
+    return () => {
+      observer.disconnect();
+      document.documentElement.style.removeProperty('--presenter-bar-height');
+    };
+  }, []);
+
   return (
-    <header className="w-full bg-[#1B4D7E] text-white border-b border-[#123659]">
+    <header
+      ref={headerRef}
+      className="relative z-50 w-full bg-[#1B4D7E] text-white border-b border-[#123659]"
+    >
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
         {/* Zone 1: Brand wordmark */}
         <div className="flex items-center gap-2.5 whitespace-nowrap shrink-0">
@@ -53,7 +81,7 @@ export const DemoControlBar: React.FC<DemoControlBarProps> = ({
                 className={`px-3.5 py-2 text-sm font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E5A93C] ${
                   isActive
                     ? isScamTab
-                      ? 'bg-[#D94E3B] text-white shadow-sm'
+                      ? 'bg-[#B33928] text-white shadow-sm'
                       : 'bg-[#FDF8EE] text-[#1B4D7E] shadow-sm font-semibold'
                     : 'text-[#DBE7F3] hover:text-white hover:bg-white/10'
                 }`}

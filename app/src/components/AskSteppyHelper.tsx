@@ -225,7 +225,7 @@ export const AskSteppyHelper: React.FC<AskSteppyHelperProps> = ({
             value={customInput}
             onChange={(e) => setCustomInput(e.target.value)}
             placeholder="Ask a question (e.g. Is there a fee?)"
-            className="flex-1 px-3 py-2 text-xs rounded-xl bg-white border border-[#D4C9B3] text-[#14293D] placeholder:text-[#7A8B9C] focus:outline-2 focus:outline-[#1B4D7E]"
+            className="flex-1 px-3 py-2 text-xs rounded-xl bg-white border border-[#D4C9B3] text-[#14293D] placeholder:text-[#5A6C7E] focus:outline-2 focus:outline-[#1B4D7E]"
           />
           <button
             type="submit"

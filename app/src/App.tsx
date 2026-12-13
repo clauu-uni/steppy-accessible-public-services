@@ -156,6 +156,13 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#FDF8EE] text-[#14293D]">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2.5 focus:text-sm focus:font-bold focus:text-[#1B4D7E] focus:shadow-lg focus:outline-2 focus:outline-offset-2 focus:outline-[#1B4D7E]"
+      >
+        Skip to main content
+      </a>
+
       {/* Top Presenter Control Bar */}
       <DemoControlBar
         mode={mode}
@@ -165,7 +172,11 @@ export default function App() {
       />
 
       {/* Spacious Demo Stage */}
-      <main className="flex-1 w-full px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+      <main
+        id="main-content"
+        tabIndex={-1}
+        className="flex-1 w-full px-4 sm:px-6 lg:px-8 py-6 sm:py-8 outline-none"
+      >
         {/* Quiet context line showing current pitch mode */}
         <div className="max-w-[1320px] mx-auto mb-4 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm text-[#4F6275]">
           <div>
@@ -191,7 +202,7 @@ export default function App() {
             )}
             {mode === 'scam' && (
               <span>
-                <strong className="text-[#D94E3B]">Anti-Scam Simulation:</strong> Demonstrating
+                <strong className="text-[#A82C1B]">Anti-Scam Simulation:</strong> Demonstrating
                 Steppy&apos;s calm protection on a lookalike domain.
               </span>
             )}

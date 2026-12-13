@@ -1,6 +1,7 @@
 import React from 'react';
 import { ShieldAlert, ArrowLeft, Globe, Copy, CreditCard } from 'lucide-react';
 import { SteppyMascot } from './SteppyMascot';
+import { useDialogFocus } from '../utils/useDialogFocus';
 
 interface ScamShieldOverlayProps {
   onLeaveSafely: () => void;
@@ -32,13 +33,19 @@ export const ScamShieldOverlay: React.FC<ScamShieldOverlayProps> = ({
   onLeaveSafely,
   onContinueAnyway,
 }) => {
+  const dialogRef = useDialogFocus<HTMLDivElement>();
+
   return (
     <div
+      ref={dialogRef}
       role="alertdialog"
       aria-modal="true"
       aria-labelledby="scam-shield-title"
-      className="absolute inset-0 z-40 flex items-center justify-center p-4 sm:p-8 overflow-y-auto"
+      aria-describedby="scam-shield-description"
+      tabIndex={-1}
+      className="fixed inset-x-0 bottom-0 z-40 flex items-start justify-center p-4 sm:p-8 overflow-y-auto outline-none"
       style={{
+        top: 'var(--presenter-bar-height, 0px)',
         backgroundColor: 'rgba(20, 41, 61, 0.72)',
         backdropFilter: 'blur(4px)',
       }}
@@ -51,7 +58,7 @@ export const ScamShieldOverlay: React.FC<ScamShieldOverlayProps> = ({
           </div>
 
           <div className="space-y-2.5 text-center sm:text-left">
-            <div className="inline-flex items-center gap-2 text-xs font-bold text-[#D94E3B]">
+            <div className="inline-flex items-center gap-2 text-xs font-bold text-[#A82C1B]">
               <ShieldAlert className="w-4 h-4 shrink-0" />
               <span>Steppy Anti-Scam Shield</span>
             </div>
@@ -63,7 +70,7 @@ export const ScamShieldOverlay: React.FC<ScamShieldOverlayProps> = ({
               Hold on — this doesn&apos;t look like the official City Hall site.
             </h2>
 
-            <p className="text-sm text-[#4F6275] leading-relaxed">
+            <p id="scam-shield-description" className="text-sm text-[#4F6275] leading-relaxed">
               Steppy paused this page before you entered any details. You are always in control of
               what you do next.
             </p>
@@ -74,7 +81,7 @@ export const ScamShieldOverlay: React.FC<ScamShieldOverlayProps> = ({
         <div className="px-6 sm:px-8 py-4 bg-[#FFF5F3] border-b border-[#F2CFC9] grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
           <div>
             <p className="text-xs font-semibold text-[#A82C1B]">Current unverified address</p>
-            <p className="font-mono font-bold text-[#D94E3B] mt-0.5 break-all">
+            <p className="font-mono font-bold text-[#A82C1B] mt-0.5 break-all">
               cityhall-fast-booking-free.net
             </p>
           </div>

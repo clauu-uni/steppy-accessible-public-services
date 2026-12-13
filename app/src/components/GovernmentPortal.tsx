@@ -276,6 +276,11 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
       } ${backdropBlocked ? 'select-none pointer-events-none' : ''}`}
       aria-hidden={backdropBlocked}
     >
+      {/* Screen-reader announcement of every guided step change (WCAG 4.1.3 Status Messages) */}
+      <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+        {isSteppyGuided ? `${stepBannerTitle}. ${getCurrentSpeechText()}` : ''}
+      </div>
+
       {/* Warm translucent non-destructive veil over background clutter when Steppy Guidance is active */}
       {isSteppyGuided && (
         <div
@@ -291,7 +296,7 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
 
       {/* Persistent Safety Banner if user chose "Continue Anyway" on Scam Site */}
       {isScamSite && !backdropBlocked && onLeaveScamSite && (
-        <div className="relative z-30 bg-[#D94E3B] text-white px-5 py-3 flex flex-wrap items-center justify-between gap-3 border-b border-[#B33928]">
+        <div className="relative z-30 bg-[#B33928] text-white px-5 py-3 flex flex-wrap items-center justify-between gap-3 border-b border-[#8F2C1E]">
           <div className="flex items-center gap-2.5 text-sm font-medium">
             <ShieldAlert className="w-5 h-5 shrink-0" />
             <span>
@@ -652,7 +657,7 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
             {showNoise && !cookieDismissed && (
               <div className="portal-noise bg-[#FFF7DF] border border-[#E5A93C] rounded-sm p-3 space-y-2 text-[11px] text-[#4E3B16]">
                 <div className="font-bold flex items-center gap-1.5">
-                  <AlertCircle className="w-3.5 h-3.5 text-[#C88B20] shrink-0" />
+                  <AlertCircle className="w-3.5 h-3.5 text-[#7A4A00] shrink-0" />
                   <span>Cookie consent</span>
                 </div>
                 <p className="leading-snug">
@@ -672,7 +677,9 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
         )}
 
         {/* CENTER MAIN CITY HALL FORM (Real fields spotlighted in-place when Steppy is active!) */}
-        <main
+        <div
+          role="region"
+          aria-label="City Hall appointment form"
           className={`relative rounded-sm border p-4 sm:p-5 dyslexia-surface low-vision-contrast ${
             a11y.dyslexiaMode
               ? 'bg-[#FAF3E3] border-[#D7C9AE]'
@@ -703,7 +710,10 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
           </div>
 
           {portalSubmitted && !isSteppyGuided ? (
-            <div className="relative z-10 p-5 bg-[#EEF7F0] border border-[#2E7D32] rounded-lg space-y-2">
+            <div
+              role="status"
+              className="relative z-10 p-5 bg-[#EEF7F0] border border-[#2E7D32] rounded-lg space-y-2"
+            >
               <div className="flex items-center gap-2 text-[#1B5E20] font-bold">
                 <CheckCircle2 className="w-5 h-5" />
                 <span>Appointment Request Registered</span>
@@ -1215,7 +1225,7 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
                             email: '',
                           })
                         }
-                        className="px-3 py-1.5 text-xs font-bold bg-[#D94E3B] text-white rounded-sm cursor-pointer"
+                        className="px-3 py-1.5 text-xs font-bold bg-[#B33928] text-white rounded-sm cursor-pointer"
                       >
                         CANCEL
                       </button>
@@ -1232,7 +1242,7 @@ export const GovernmentPortal: React.FC<GovernmentPortalProps> = ({
               )}
             </form>
           )}
-        </main>
+        </div>
 
         {/* RIGHT SIDEBAR: Social Services, Certificates, Support (matches inspiration!) */}
         {showSidebars && (
