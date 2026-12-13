@@ -184,7 +184,7 @@ Five students from **Universitat Politècnica de València (UPV)** — interdisc
 
 ## Standards & evidence base
 
-Steppy's accessibility decisions are grounded in recognised standards and public evidence (target: **WCAG 2.2 Level AA**; manual audit still pending for full conformance):
+Steppy's accessibility decisions are grounded in recognised standards and public evidence (concept target: **WCAG 2.2 Level AA**):
 
 - [WCAG 2.2 (W3C WAI)](https://www.w3.org/WAI/standards-guidelines/wcag/) — web content accessibility criteria (A/AA).
 - [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) — keyboard/focus patterns for dialogs, switches, menus and form controls.
