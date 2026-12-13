@@ -2,7 +2,7 @@ import React from 'react';
 
 export type MascotMood = 'friendly' | 'guiding' | 'alert' | 'celebrating';
 
-const MASCOT_SRC = '/assets/aistudio/image_b6f71674.png';
+const MASCOT_SRC = `${import.meta.env.BASE_URL}assets/aistudio/image_b6f71674.png`;
 
 interface SteppyMascotProps {
   mood?: MascotMood;
